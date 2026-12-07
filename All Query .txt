@@ -1,0 +1,27 @@
+CREATE TABLE MenuList (
+    ItemId INT PRIMARY KEY IDENTITY(500,1),
+    ItemName VARCHAR(100),
+    Description VARCHAR(255),
+    Category VARCHAR(50),
+    Price DECIMAL(5,2)
+);
+
+
+INSERT INTO MenuList (ItemName, Description, Category, Price) VALUES ('Chicken Burger', 'A juicy chicken patty with lettuce, tomato, and mayo', 'Main Course', 5.99);
+INSERT INTO MenuList (ItemName, Description, Category, Price) VALUES ('Veggie Pizza', 'A large pizza with bell peppers, olives, and mushrooms', 'Main Course', 7.99);
+INSERT INTO MenuList (ItemName, Description, Category, Price) VALUES ('Caesar Salad', 'Fresh romaine lettuce with Caesar dressing and croutons', 'Appetizer', 3.99);
+INSERT INTO MenuList (ItemName, Description, Category, Price) VALUES ('Chocolate Cake', 'A rich and moist chocolate cake with a creamy frosting', 'Dessert', 4.99);
+INSERT INTO MenuList (ItemName, Description, Category, Price) VALUES ('Lemonade', 'A refreshing drink made from lemons', 'Beverage', 2.99);
+
+select * from MenuList
+
+CREATE TABLE Orders (
+    OrderId INT PRIMARY KEY IDENTITY(5000,1),
+    CustomerName VARCHAR(100),
+    PhoneNumber VARCHAR(15),
+    TotalItems INT,
+    OrderDate DATETIME,
+    TotalPrice DECIMAL(5,2)
+);
+
+select * from Orders

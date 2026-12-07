@@ -1,0 +1,510 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Downloads\\RestaurantManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\addmenulist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\addmenulist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\orderprocessing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\orderprocessing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\adminalluser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\adminalluser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\orderprocessing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\orderprocessing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\orderprocessing.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\orderprocessing.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\addmenulist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\addmenulist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\adminalluser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\adminalluser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\adminalluser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\adminalluser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Downloads\\RestaurantManagement\\ShihabDarabase.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ShihabDarabase.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Downloads\\RestaurantManagement\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|E:\\Downloads\\RestaurantManagement\\restaurantmanagement\\owner.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A2D07B-9550-4329-959D-93998E6617A6}|RestaurantManagement\\RestaurantManagement.csproj|solutionrelative:restaurantmanagement\\owner.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\EmployeeData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantManagement\\EmployeeData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\ManagerDashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\ManagerDashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\CashierDashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\CashierDashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\ManagerDashboard.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\EmployeeData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestaurantManagement\\EmployeeData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MD. Shihab Hossain\\Desktop\\Git\\RestaurantManagement\\RestaurantManagement\\ItemsList.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MD. Shihab Hossain\\Desktop\\Git\\RestaurantManagement\\RestaurantManagement\\ItemsList.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MD. Shihab Hossain\\Desktop\\Git\\RestaurantManagement\\RestaurantManagement\\ItemsList.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MD. Shihab Hossain\\Desktop\\Git\\RestaurantManagement\\RestaurantManagement\\ItemsList.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 240,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminAllUser.cs [Design]",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\AdminAllUser.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\AdminAllUser.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\RestaurantManagement 1\\RestaurantManagement\\RestaurantManagement\\AdminAllUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2026-12-07T23:17:39.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminAllUser.cs",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\AdminAllUser.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\AdminAllUser.cs",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\AdminAllUser.cs",
+              "RelativeToolTip": "RestaurantManagement\\AdminAllUser.cs",
+              "ViewState": "AQIAAE4AAAAAAAAAAAAAwIEAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:39.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Owner.cs [Design]",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\Owner.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\Owner.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\RestaurantManagement 1\\RestaurantManagement\\RestaurantManagement\\Owner.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-12-07T23:17:39.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddMenuList.cs [Design]",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\AddMenuList.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\AddMenuList.cs",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\AddMenuList.cs [Design]",
+              "RelativeToolTip": "RestaurantManagement\\AddMenuList.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.089Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderProcessing.cs [Design]",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\OrderProcessing.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\OrderProcessing.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\RestaurantManagement 1\\RestaurantManagement\\RestaurantManagement\\OrderProcessing.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-12-07T23:17:41.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Owner.cs",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\Owner.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\Owner.cs",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\Owner.cs",
+              "RelativeToolTip": "RestaurantManagement\\Owner.cs",
+              "ViewState": "AQIAADEAAAAAAAAAAAAgwEoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-12-07T23:17:41.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataAccess.cs",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\DataAccess.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\DataAccess.cs",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\DataAccess.cs",
+              "RelativeToolTip": "RestaurantManagement\\DataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.098Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderDetails.cs [Design]",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\OrderDetails.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\OrderDetails.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\RestaurantManagement 1\\RestaurantManagement\\RestaurantManagement\\OrderDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-12-07T23:17:41.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormLogin.cs [Design]",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\FormLogin.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\FormLogin.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\RestaurantManagement 1\\RestaurantManagement\\RestaurantManagement\\FormLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-12-07T23:17:41.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderProcessing.cs",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\OrderProcessing.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\OrderProcessing.cs",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\OrderProcessing.cs",
+              "RelativeToolTip": "RestaurantManagement\\OrderProcessing.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAApwDgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-12-07T23:17:41.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderProcessing.Designer.cs",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\OrderProcessing.Designer.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\OrderProcessing.Designer.cs",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\OrderProcessing.Designer.cs",
+              "RelativeToolTip": "RestaurantManagement\\OrderProcessing.Designer.cs",
+              "ViewState": "AQIAAH8AAAAAAAAAAAAnwJIAAABYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2026-12-07T23:17:41.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\App.config",
+              "RelativeDocumentMoniker": "RestaurantManagement\\App.config",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\App.config",
+              "RelativeToolTip": "RestaurantManagement\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-12-07T23:17:41.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Employee.cs [Design]",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\Employee.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\Employee.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\RestaurantManagement 1\\RestaurantManagement\\RestaurantManagement\\Employee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\Program.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\Program.cs",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\Program.cs",
+              "RelativeToolTip": "RestaurantManagement\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\FormLogin.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\FormLogin.cs",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\FormLogin.cs",
+              "RelativeToolTip": "RestaurantManagement\\FormLogin.cs",
+              "ViewState": "AQIAAD0AAAAAAAAAAAArwE8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-12-07T23:17:41.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AddMenuList.cs",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\AddMenuList.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\AddMenuList.cs",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\AddMenuList.cs",
+              "RelativeToolTip": "RestaurantManagement\\AddMenuList.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAApwKwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.103Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\Employee.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\Employee.cs",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\Employee.cs",
+              "RelativeToolTip": "RestaurantManagement\\Employee.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAtwCgAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ItemsList.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Git\\RestaurantManagement\\RestaurantManagement\\ItemsList.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Git\\RestaurantManagement\\RestaurantManagement\\ItemsList.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminAllUser.Designer.cs",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\AdminAllUser.Designer.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\AdminAllUser.Designer.cs",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\AdminAllUser.Designer.cs",
+              "RelativeToolTip": "RestaurantManagement\\AdminAllUser.Designer.cs",
+              "ViewState": "AQIAANcAAAAAAAAAAAAQwCMBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ShihabDarabase.sql",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\ShihabDarabase.sql",
+              "RelativeDocumentMoniker": "ShihabDarabase.sql",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\ShihabDarabase.sql",
+              "RelativeToolTip": "ShihabDarabase.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-07T23:17:41.118Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "SQLQuery1.sql",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\SQLQuery1.sql",
+              "RelativeToolTip": "SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-07T23:17:41.332Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ItemsList.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Git\\RestaurantManagement\\RestaurantManagement\\ItemsList.Designer.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Git\\RestaurantManagement\\RestaurantManagement\\ItemsList.Designer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.351Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ItemsList.resx",
+              "DocumentMoniker": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Git\\RestaurantManagement\\RestaurantManagement\\ItemsList.resx",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Git\\RestaurantManagement\\RestaurantManagement\\ItemsList.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-07T23:17:41.391Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ItemsList.cs",
+              "DocumentMoniker": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Git\\RestaurantManagement\\RestaurantManagement\\ItemsList.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Git\\RestaurantManagement\\RestaurantManagement\\ItemsList.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAawBIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.407Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Owner.Designer.cs",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\Owner.Designer.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\Owner.Designer.cs",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\Owner.Designer.cs",
+              "RelativeToolTip": "RestaurantManagement\\Owner.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAF0AAABiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2026-12-07T23:17:41.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EmployeeData.cs",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\EmployeeData.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\EmployeeData.cs",
+              "ToolTip": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\EmployeeData.cs",
+              "RelativeToolTip": "RestaurantManagement\\EmployeeData.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.409Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EmployeeData.cs [Design]",
+              "DocumentMoniker": "E:\\Downloads\\RestaurantManagement\\RestaurantManagement\\EmployeeData.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement\\EmployeeData.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\EmployeeData.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ManagerDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\ManagerDashboard.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\ManagerDashboard.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CashierDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\CashierDashboard.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\CashierDashboard.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.542Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ManagerDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\ManagerDashboard.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\ManagerDashboard.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.557Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CashierDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\CashierDashboard.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\CashierDashboard.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ManagerDashboard.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\ManagerDashboard.Designer.cs",
+              "ToolTip": "C:\\Users\\MD. Shihab Hossain\\Desktop\\Navid\\RestaurantManagement\\RestaurantManagement\\RestaurantManagement\\ManagerDashboard.Designer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:17:41.559Z",
+              "OwnerCaption": "%3"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 83,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

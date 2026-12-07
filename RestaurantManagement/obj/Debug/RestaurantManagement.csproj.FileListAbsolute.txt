@@ -1,0 +1,99 @@
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.AssemblyReference.cache
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Form1.resources
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Form2.resources
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Form3.resources
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Properties.Resources.resources
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.GenerateResource.cache
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.CoreCompileInputs.cache
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.exe.config
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.exe
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.pdb
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.exe
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.pdb
+C:\Users\NAVID\Downloads\Compressed\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.AssemblyReference.cache
+C:\Users\NAVID\Downloads\Compressed\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Form1.resources
+C:\Users\NAVID\Downloads\Compressed\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.ManagerDashboard.resources
+C:\Users\NAVID\Downloads\Compressed\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Form3.resources
+C:\Users\NAVID\Downloads\Compressed\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Properties.Resources.resources
+C:\Users\NAVID\Downloads\Compressed\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.GenerateResource.cache
+C:\Users\NAVID\Downloads\Compressed\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.CoreCompileInputs.cache
+C:\Users\NAVID\Downloads\Compressed\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.exe
+C:\Users\NAVID\Downloads\Compressed\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.pdb
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.exe.config
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.exe
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.pdb
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.AssemblyReference.cache
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Properties.Resources.resources
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.GenerateResource.cache
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.CoreCompileInputs.cache
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.exe
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.pdb
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.FormLogin.resources
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Owner.resources
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Employee.resources
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.EmpData.resources
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.ItemsList.resources
+C:\Users\MD. Shihab Hossain\Desktop\Navid\RestaurantManagement\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.AdminAllUser.resources
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.exe.config
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.exe
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.pdb
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.AssemblyReference.cache
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.AdminAllUser.resources
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.EmpData.resources
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.FormLogin.resources
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.ItemsList.resources
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Owner.resources
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Employee.resources
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Properties.Resources.resources
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.GenerateResource.cache
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.CoreCompileInputs.cache
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.exe
+C:\Users\MD. Shihab Hossain\Desktop\Git\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.pdb
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.exe.config
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.exe
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.pdb
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.AssemblyReference.cache
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.AdminAllUser.resources
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.EmpData.resources
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.FormLogin.resources
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Owner.resources
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Employee.resources
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Properties.Resources.resources
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.GenerateResource.cache
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.CoreCompileInputs.cache
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.exe
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.pdb
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.AddMenuList.resources
+C:\Users\NAVID\OneDrive - American International University-Bangladesh\Desktop\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.OrderProcessing.resources
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.exe.config
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.exe
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.pdb
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.AssemblyReference.cache
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.AddMenuList.resources
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.AdminAllUser.resources
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.FormLogin.resources
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.OrderDetails.resources
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.OrderProcessing.resources
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Owner.resources
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Employee.resources
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Properties.Resources.resources
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.GenerateResource.cache
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.CoreCompileInputs.cache
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.exe
+C:\Users\MD. Shihab Hossain\Desktop\RestaurantManagement 1\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.pdb
+E:\Downloads\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.exe.config
+E:\Downloads\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.exe
+E:\Downloads\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.pdb
+E:\Downloads\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.AssemblyReference.cache
+E:\Downloads\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.AddMenuList.resources
+E:\Downloads\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.AdminAllUser.resources
+E:\Downloads\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.FormLogin.resources
+E:\Downloads\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.OrderDetails.resources
+E:\Downloads\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.OrderProcessing.resources
+E:\Downloads\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Owner.resources
+E:\Downloads\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Employee.resources
+E:\Downloads\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Properties.Resources.resources
+E:\Downloads\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.GenerateResource.cache
+E:\Downloads\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.CoreCompileInputs.cache
+E:\Downloads\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.exe
+E:\Downloads\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.pdb
